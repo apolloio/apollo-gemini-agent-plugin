@@ -27,7 +27,7 @@ The skills are maintained in [apolloio/apollo-mcp-plugin](https://github.com/apo
 
 ## Security
 
-Report vulnerabilities as described in the [security policy](https://github.com/apolloio/apollo-mcp-plugin/blob/main/SECURITY.md).
+Report vulnerabilities as described in the [security policy](SECURITY.md).
 
 ## License
 
