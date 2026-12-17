@@ -23,7 +23,7 @@ skills/<name>/SKILL.md   one folder per skill
 
 ## Source of truth
 
-The skills are maintained in [apolloio/apollo-mcp-plugin](https://github.com/apolloio/apollo-mcp-plugin) and mirrored here. Open changes there.
+The skills are maintained in [apolloio/apollo-mcp-plugin](https://github.com/apolloio/apollo-mcp-plugin). A daily workflow (`.github/workflows/sync-skills.yml`) copies `skills/` and the plugin version from its `main` branch and opens a pull request here when something changed. Open skill changes there, not here.
 
 ## Security
 
